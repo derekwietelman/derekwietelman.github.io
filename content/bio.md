@@ -26,5 +26,5 @@ sections:
 
         ![Two elk standing on a paved trail beside a wooden fence, with autumn aspens behind](bio/lake-estes-elk.jpg "Two Rocky Mountain elk join me for an autumn run around Lake Estes.")
 
-        I live in the Denver metro area with my wife, four-year-old daughter, and two cats. I enjoy baseball (especially sabermetrics), trying out new plant-based recipes, and searching for kid-friendly hikes along the Front Range. I’m always happy to talk about research, potential collaborations, or good trail recommendations, so [feel free to reach out](/contact/).
+        I live in the Denver metro area with my wife, four-year-old daughter, and two cats. I enjoy trying out new vegetarian recipes, baseball (especially sabermetrics), running anything from a 5K to a half marathon, and searching for kid-friendly day hikes along the Front Range. I’m always happy to talk about research or potential collaborations, so [feel free to reach out](/contact/).
 ---
