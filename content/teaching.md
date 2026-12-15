@@ -27,7 +27,7 @@ sections:
 
         I am not teaching during the Spring 2027 semester.
 
-        My [current CV](/cv/) lists a full history of my teaching experience.
+        My [current CV](/cv/) lists my teaching experience.
 
         ![The San Diego River at sunset, with a small tree-covered island between leafy banks under an orange sky](teaching/san-diego-river.jpg "Sunset over the San Diego River in Mission Valley.")
 ---
