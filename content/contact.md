@@ -48,7 +48,7 @@ sections:
         - University of Colorado Boulder
         - 483 UCB
         - Boulder, CO 80309-0483
-      image: contact/boulder-creek.jpg
-      image_alt: Boulder Creek flowing between rocky, tree-lined banks
-      caption: Taking a lunchtime walk along Boulder Creek.
+      image: contact/clear-creek.jpg
+      image_alt: Clear Creek flowing through a gap in the ice, with snowy rocks, bare aspens and forested mountains under a blue sky with wispy clouds
+      caption: A winter afternoon exploring near Clear Creek, whose snowmelt eventually becomes drinking water for my hometown of Thornton.
 ---
