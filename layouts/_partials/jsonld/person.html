@@ -1,0 +1,26 @@
+{{/* Homepage: tells search engines who the site is about, linking the name to the employer and
+     profile pages. The job details come from `search_profile` in data/authors/me.yaml, and the profile
+     links from the Contact page's "Find Me On" list, so a link added there is included here too. */}}
+{{- $me := index hugo.Data.authors "me" -}}
+{{- $job := $me.search_profile -}}
+{{- $profiles := slice -}}
+{{- with site.GetPage "/contact" -}}
+  {{- range .Params.sections -}}
+    {{- range .content.social }}{{ $profiles = $profiles | append .url }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "@id" (printf "%s#person" site.BaseURL)
+  "name" $me.name.display
+  "url" site.BaseURL
+  "description" site.Params.hugoblox.identity.description
+  "jobTitle" $job.job_title
+  "worksFor" (dict "@type" "CollegeOrUniversity" "name" $job.employer "url" $job.employer_url)
+  "affiliation" (dict "@type" "Organization" "name" $job.department "url" $job.department_url)
+  "sameAs" $profiles
+-}}
+<script type="application/ld+json">
+{{ $person | jsonify (dict "indent" "  ") | safeJS }}
+</script>

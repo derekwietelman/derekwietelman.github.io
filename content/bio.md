@@ -13,8 +13,8 @@ type: landing
 sidebar:
   hidden: true
 # Photo width for the image hook: full width less the 16px side padding on phones,
-# up to 800px (the width of the text, set in custom.css) on larger screens.
-image_sizes: "(max-width: 639px) calc(100vw - 32px), (max-width: 847px) calc(100vw - 48px), 800px"
+# up to 744px (93% of the text column, set in custom.css) on larger screens.
+image_sizes: "(max-width: 639px) calc(100vw - 32px), (max-width: 847px) calc(93vw - 45px), 744px"
 
 sections:
   - block: markdown

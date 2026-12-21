@@ -1,10 +1,11 @@
-{{/* Override of the theme's 404 page: a short message and a link home, instead of a list of "latest" pages. */}}
+{{/* Override of the theme's 404 page: a short message and links to the main pages, instead of a list of "latest" pages.
+     Side padding for phones is in custom.css. */}}
 {{- define "main" -}}
 {{/* Exclude 404 page from search indexing */}}
-<div data-pagefind-ignore class="flex flex-col justify-center">
+<main id="main-content" tabindex="-1" data-pagefind-ignore class="not-found flex flex-col justify-center">
   <article class="container mx-auto prose prose-slate lg:prose-xl dark:prose-invert">
     <h1 class="lg:text-6xl">{{ i18n "page_not_found" }}</h1>
-    <p>Sorry, this page doesn't exist. <a href="{{ "/" | relLangURL }}">Go to the homepage</a>.</p>
+    <p>Sorry, this page doesn't exist. Try the <a href="{{ "/" | relLangURL }}">homepage</a>, my <a href="{{ "/research/" | relLangURL }}">research</a>, or my <a href="{{ "/cv/" | relLangURL }}">CV</a>.</p>
   </article>
-</div>
+</main>
 {{- end -}}

@@ -1,0 +1,30 @@
+{{/* Paper pages: the citation tags Google Scholar reads (scholar.google.com/intl/en/scholar/inclusion.html).
+     Everything comes from the paper's front matter. The date is the year only, as in a citation.
+     Scholar only accepts a PDF in the same folder as the paper's page, so the build also puts a copy
+     of the paper's file from static/files/ there; the original in static/files/ is the only one to update. */}}
+{{ if and .IsPage (eq .Type "publications") }}
+  <meta name="citation_title" content="{{ .Title | plainify }}">
+  {{ range .Params.authors }}
+  <meta name="citation_author" content="{{ (partial "functions/get_author_profile" .).title }}">
+  {{ end }}
+  <meta name="citation_publication_date" content="{{ .Date.Format "2006" }}">
+  {{ $pub := .Params.publication }}
+  {{ if reflect.IsMap $pub }}
+    {{ with $pub.name }}<meta name="citation_journal_title" content="{{ . }}">{{ end }}
+    {{ with $pub.volume }}<meta name="citation_volume" content="{{ strings.TrimPrefix "Vol. " (string .) }}">{{ end }}
+    {{ with $pub.issue }}<meta name="citation_issue" content="{{ . }}">{{ end }}
+    {{ with $pub.pages }}
+      {{ $pages := split (string .) "–" }}
+      <meta name="citation_firstpage" content="{{ index $pages 0 }}">
+      {{ if gt (len $pages) 1 }}<meta name="citation_lastpage" content="{{ index $pages 1 }}">{{ end }}
+    {{ end }}
+  {{ end }}
+  {{ with .Params.hugoblox.ids.doi }}<meta name="citation_doi" content="{{ . }}">{{ end }}
+  {{ $folder := strings.TrimPrefix "/" .RelPermalink }}
+  {{ range first 1 (where .Params.links "type" "pdf") }}
+    {{ if strings.HasPrefix .url "/files/" }}
+      {{ $copy := readFile (printf "static%s" .url) | resources.FromString (path.Join $folder (path.Base .url)) }}
+      <meta name="citation_pdf_url" content="{{ $copy.Permalink }}">
+    {{ end }}
+  {{ end }}
+{{ end }}

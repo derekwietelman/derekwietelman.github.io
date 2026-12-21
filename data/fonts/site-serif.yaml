@@ -1,0 +1,28 @@
+# Font pack for this site: the theme's "academic" pack without its Google Fonts request.
+# That request asks for weights Source Serif 4 and Lora don't have, so Google never sent
+# them and each browser fell back to a different font. The site's font is loaded in
+# assets/css/custom.css instead (files in static/fonts/), and these are only the fallbacks.
+hugoblox:
+  meta:
+    format: "hugoblox-font@1"
+    name: "Site Serif"
+    style: "serif"
+  families:
+    heading: "system-serif"
+    body: "system-serif"
+    code: "system-mono"
+  weights:
+    heading: [500, 600, 700]
+    body: [400, 600]
+    code: [400]
+  leading:
+    heading: 1.2
+    body: 1.7
+    code: 1.5
+  tracking:
+    heading: "0"
+    body: "0"
+  variable:
+    heading: false
+    body: false
+    code: false

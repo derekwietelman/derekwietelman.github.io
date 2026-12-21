@@ -1,4 +1,5 @@
-{{/* Override of the theme's WebSite structured data: adds the site name, which Google uses to choose the name it shows in search results. */}}
+{{/* Override of the theme's WebSite structured data: adds the site name, which Google uses to choose the name it shows in search results,
+     and is followed by the Person data (person.html). Used on the homepage only. */}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -14,3 +15,4 @@
   "url": {{site.BaseURL}}
 }
 </script>
+{{ partial "jsonld/person.html" . }}

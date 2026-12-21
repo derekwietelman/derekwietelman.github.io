@@ -9,6 +9,15 @@ role: Economist
 bio: |
   Derek Wietelman is a postdoctoral associate at the University of Colorado Boulder.
 
+# For search engines only (not shown on the site); used by layouts/_partials/jsonld/person.html.
+# Update these when the job changes.
+search_profile:
+  job_title: Postdoctoral Associate
+  employer: University of Colorado Boulder
+  employer_url: https://www.colorado.edu
+  department: Institute of Behavioral Science
+  department_url: https://ibs.colorado.edu
+
 links:
   - icon: at-symbol
     url: mailto:derek.wietelman@colorado.edu

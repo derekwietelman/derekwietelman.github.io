@@ -3,7 +3,7 @@
      before commas; coauthor names link to their pages (data/coauthors.yaml). The title has a paper-title class, so
      custom.css can make it smaller on phones. The abstract/type/publication block has a paper-details class, so
      custom.css can set its text and label sizes. The Publication row
-     follows the CV's format, and is labeled "Status" on working papers (see the note there). Otherwise identical to
+     follows the CV's format, and is labeled "Status" on working papers (see the note there). <main> has an id for the skip link (baseof.html). Otherwise identical to
      the theme's copy. */}}
 {{ define "main" }}
 
@@ -23,7 +23,7 @@
   {{ partial "components/sidebar.html" (dict "context" . "no_sidebar" true) }}
   {{ partial "components/toc.html" . }}
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
-    <main class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+    <main id="main-content" tabindex="-1" class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
 
       {{ if .Params.show_breadcrumb }}
       <div class="mb-4">

@@ -1,0 +1,8 @@
+{{/* Start downloading the site's font right away, so text doesn't first appear in a
+     fallback font and then shift. The italic is only needed up front where there are
+     italics: the homepage, the Research page and the paper pages. The font itself is set
+     at the top of assets/css/custom.css. */}}
+<link rel="preload" href="{{ "fonts/source-serif-4.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ if or .IsHome (strings.HasPrefix .RelPermalink "/research/") }}
+<link rel="preload" href="{{ "fonts/source-serif-4-italic.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ end }}

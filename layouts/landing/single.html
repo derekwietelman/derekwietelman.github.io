@@ -1,0 +1,13 @@
+{{/* Override of the theme's landing page template (Bio, CV, Research, Teaching, Contact): marks the page's content
+     as <main>, and adds a main heading for screen readers and search engines on a page that doesn't show its own
+     title (Research, which starts with "Peer-Reviewed Publications"). The other pages' blocks show the title as the <h1>. */}}
+{{- define "main" -}}
+{{- $title_shown := false -}}
+{{- range .Params.sections -}}
+  {{- if eq .content.title $.Title }}{{ $title_shown = true }}{{ end -}}
+{{- end -}}
+<main id="main-content" tabindex="-1">
+{{ if not $title_shown }}<h1 class="visually-hidden">{{ .Title }}</h1>{{ end }}
+{{ partial "landing_page.html" . }}
+</main>
+{{- end -}}

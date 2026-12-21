@@ -15,13 +15,13 @@
     <div class="flex-shrink-0 w-12 h-12 bg-primary-100 dark:bg-primary-500/10 rounded-full flex items-center justify-center border border-primary-200 dark:border-primary-500/20">
       {{ partial "functions/get_icon" (dict "name" .icon "attributes" "class=\"w-6 h-6 text-primary-600 dark:text-primary-400\"") }}
     </div>
-    <h3 class="ml-4 font-bold text-gray-900 dark:text-white">{{ .title }}</h3>
+    <h2 class="ml-4 font-bold text-gray-900 dark:text-white">{{ .title }}</h2>
   </div>
 {{ end }}
 
 <div class="contact-photo">
   {{ with index $content "title" }}
-  <h2 class="contact-title font-bold text-gray-900 dark:text-white">{{ . }}</h2>
+  <h1 class="contact-title font-bold text-gray-900 dark:text-white">{{ . }}</h1>
   {{ end }}
   {{ with index $content "intro" }}
   <div class="contact-intro">{{ $page.RenderString (dict "display" "block") . }}</div>
