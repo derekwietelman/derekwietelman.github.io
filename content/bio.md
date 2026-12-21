@@ -20,11 +20,11 @@ sections:
       text: |-
         My research career began late in my undergraduate studies as a statistics major at [Oklahoma State University](https://okstate.edu), when I realized that I cared more about analyzing the causal effects of public policy than about becoming a polling expert à la Nate Silver. I was first interested in understanding how energy-intensive firms and landowners respond to environmental regulation. This theme runs through much of my early work, including publications on [property value effects of Endangered Species Act listings](/research/chicken/), [voluntary third-party certifications for oil and gas projects](/research/fracking/), and [energy efficiency rules for heavy-duty trucking firms](/research/trucks/).
 
-        ![Rapids and rocky banks of the Potomac River at Great Falls](bio/great-falls.jpg "A view of the Potomac River at Great Falls, one of my favorite places to hike in the DMV.")
+        ![A rocky trail crossed by tree roots, with boulders and trees on both sides](bio/billy-goat-trail.jpg "The rocky Billy Goat Trail near Great Falls, one of my favorite hikes in the DMV.")
 
         Early-career stints at [Indiana University](https://bloomington.iu.edu) and [Resources for the Future](https://www.rff.org) confirmed my passion for research in environmental economics. In 2020, I began my doctoral studies in the [Department of Agricultural and Resource Economics](https://arec.umd.edu) at the [University of Maryland](https://umd.edu), where I was co-advised by [David Newburn](https://sites.google.com/umd.edu/dnewburn) and [Louis Preonas](https://louispreonas.com). After earning my Ph.D. in 2026, I joined the [Institute of Behavioral Science](https://ibs.colorado.edu) at the [University of Colorado Boulder](https://www.colorado.edu) as a [postdoctoral associate](https://ibs.colorado.edu/people/derek-wietelman/).
 
-        ![Two elk standing on a paved trail beside a wooden fence, with autumn aspens behind](bio/lake-estes-elk.jpg "Two Rocky Mountain elk join me for an autumn run around Lake Estes.")
+        ![Two elk standing on a paved trail beside a wooden fence, with golden aspens behind](bio/lake-estes-elk.jpg "Two Rocky Mountain elk (*Cervus canadensis nelsoni*) join me for a run around Lake Estes.")
 
         I live in the Denver metro area with my wife, four-year-old daughter, and two cats. I enjoy searching for kid-friendly day hikes along the Front Range, running anything from a 5K to a half marathon, baseball (especially sabermetrics), and trying out new vegetarian recipes. I’m always happy to talk about research or potential collaborations, so [feel free to reach out](/contact/).
 ---

@@ -9,7 +9,7 @@
      - "(with …)" lists the coauthors, leaving out the site owner ("me"). Each
        name links to the coauthor's page from data/coauthors.yaml (website only),
        opening in a new tab like the site's other outside links.
-       Names stay on one line, except on phones (see the cv-name note below).
+       Names stay on one line, except on phones (see the cv-name note in functions/coauthors.html).
      - Published papers: journal name (italic on the site, bold italic on the
        CV; class cv-journal in custom.css), then volume(issue): pages from the
        `publication:` fields, with the "Vol. " prefix dropped. On phones a page
@@ -25,40 +25,9 @@
 {{ $top_award := "" }}
 {{ with $item.Params.awards }}{{ $top_award = index . 0 }}{{ end }}
 
-{{/* Coauthors: everyone in `authors:` except the site owner. A name listed in
-     data/coauthors.yaml links to that coauthor's website or profile. */}}
-{{ $links := hugo.Data.coauthors | default dict }}
-{{ $co := slice }}
-{{ range $item.Params.authors }}
-  {{ if ne . "me" }}
-    {{ $name := . }}
-    {{/* Each name sits in a cv-name span. On wider screens custom.css keeps
-         the whole name on one line. On phones it may break only after the
-         first name: the rest is joined by non-breaking spaces, so a middle
-         initial stays with the last name ("Casey" / "J. Wichman"), as the
-         CV's "Casey J.~Wichman" tie does. */}}
-    {{ $parts := split $name " " }}
-    {{ $shown := index $parts 0 }}
-    {{ with after 1 $parts }}
-      {{ $shown = printf "%s %s" $shown (delimit . "&nbsp;") }}
-    {{ end }}
-    {{ $shown = printf "<span class=\"cv-name\">%s</span>" $shown }}
-    {{ with index $links $name }}
-      {{ $co = $co | append (printf "<a href=\"%s\" class=\"underline\" target=\"_blank\" rel=\"noopener\">%s</a>" . $shown) }}
-    {{ else }}
-      {{ $co = $co | append $shown }}
-    {{ end }}
-  {{ end }}
-{{ end }}
-{{ $n := len $co }}
-{{ $with := "" }}
-{{ if eq $n 1 }}
-  {{ $with = index $co 0 }}
-{{ else if eq $n 2 }}
-  {{ $with = printf "%s and %s" (index $co 0) (index $co 1) }}
-{{ else if gt $n 2 }}
-  {{ $with = printf "%s, and %s" (delimit (first (sub $n 1) $co) ", ") (index $co (sub $n 1)) }}
-{{ end }}
+{{/* Coauthors: everyone in `authors:` except the site owner, linked and joined
+     ("A, B, and C") by layouts/_partials/functions/coauthors.html. */}}
+{{ $with := partial "functions/coauthors.html" $item.Params.authors }}
 
 {{/* Title: "Title" before "(with …)"; "Title." when there are no coauthors. */}}
 {{ $title := $item.Title }}

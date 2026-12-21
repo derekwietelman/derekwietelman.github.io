@@ -24,5 +24,5 @@ sections:
 
         Last updated: {{< cv-updated >}}.
 
-        ![The Rio Grande in early-morning light, with the Sandia Mountains beyond the trees on the far bank](cv/rio-grande.jpg "An early-morning stroll along the Rio Grande, with the Sandia Mountains visible in the distance.")
+        ![Cherry blossoms hanging over the calm water of the Tidal Basin](cv/tidal-basin.jpg "A spring morning under the cherry blossoms at the Tidal Basin, constructed in the late 1800s to help control flooding and flush the Washington Channel.")
 ---

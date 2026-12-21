@@ -29,5 +29,5 @@ sections:
 
         My [current CV](/cv/) lists my teaching experience.
 
-        ![The San Diego River at sunset, with a small tree-covered island between leafy banks under an orange sky](teaching/san-diego-river.jpg "Sunset over the San Diego River in Mission Valley.")
+        ![The Potomac River between rocky banks lined with orange and gold fall foliage, with a bridge in the distance](teaching/potomac-river.jpg "An autumn morning along the Potomac River, downstream from where a Civil War–era aqueduct still draws the capital's drinking water.")
 ---
