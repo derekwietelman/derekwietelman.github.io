@@ -35,7 +35,7 @@ sections:
     id: research-photo-1
     content:
       text: |-
-        ![The Rio Grande in early-morning light, with the Sandia Mountains beyond the trees on the far bank](research/rio-grande.jpg "A summer sunrise over the Sandia Mountains and the Rio Grande, which carries snowmelt from the Rockies to taps in Albuquerque.")
+        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder Creek, whose mountain headwaters supply much of Boulder's drinking water.")
 
   - block: collection
     id: working-papers
@@ -53,7 +53,7 @@ sections:
     id: research-photo-2
     content:
       text: |-
-        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder Creek, whose mountain headwaters supply much of Boulder's drinking water.")
+        ![The San Diego River at sunset, with a small tree-covered island between leafy banks under an orange sky](research/san-diego-river.jpg "A summer sunset over Mission Valley and the San Diego River, which is dammed upstream to help supply the city's drinking water.")
 
   - block: works-in-progress
     id: works-in-progress

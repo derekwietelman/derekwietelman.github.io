@@ -247,10 +247,10 @@ html:root {
     object-fit: cover;
   }
   #research-photo-1 figure img {
-    object-position: 50% 45%;
+    object-position: 50% 56%;
   }
   #research-photo-2 figure img {
-    object-position: 50% 56%;
+    object-position: 50% 25%;
   }
 }
 

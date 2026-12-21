@@ -24,5 +24,5 @@ sections:
 
         Last updated: {{< cv-updated >}}.
 
-        ![Cherry blossoms hanging over the calm water of the Tidal Basin](cv/tidal-basin.jpg "A spring morning under the cherry blossoms at the Tidal Basin, built to harness the Potomac's tides and clear silt from the Washington Channel.")
+        ![The Rio Grande in early-morning light, with the Sandia Mountains beyond the trees on the far bank](cv/rio-grande.jpg "A spring morning view of the Sandia Mountains and the Rio Grande, which carries snowmelt from the Rockies to taps in Albuquerque.")
 ---
