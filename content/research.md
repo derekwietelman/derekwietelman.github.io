@@ -35,7 +35,7 @@ sections:
     id: research-photo-1
     content:
       text: |-
-        ![The Rio Grande in early-morning light, with the Sandia Mountains beyond the trees on the far bank](research/rio-grande.jpg "A summer morning stroll along the Rio Grande, which begins in Colorado's San Juan Mountains and helps supply drinking water to taps in Albuquerque.")
+        ![The Rio Grande in early-morning light, with the Sandia Mountains beyond the trees on the far bank](research/rio-grande.jpg "A summer sunrise over the Sandia Mountains and the Rio Grande, which carries snowmelt from the Rockies to taps in Albuquerque.")
 
   - block: collection
     id: working-papers
@@ -53,7 +53,7 @@ sections:
     id: research-photo-2
     content:
       text: |-
-        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning along Boulder Creek, whose headwaters along the Continental Divide supply much of Boulder's drinking water.")
+        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder Creek, whose mountain headwaters supply much of Boulder's drinking water.")
 
   - block: works-in-progress
     id: works-in-progress
