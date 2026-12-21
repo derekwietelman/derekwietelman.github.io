@@ -50,5 +50,5 @@ sections:
         - Boulder, CO 80309-0483
       image: contact/clear-creek.jpg
       image_alt: Clear Creek flowing through a gap in the ice, with snowy rocks, bare aspens and forested mountains under a blue sky with wispy clouds
-      caption: A winter afternoon exploring near Clear Creek, whose snowmelt eventually becomes drinking water for my hometown of Thornton.
+      caption: A winter afternoon exploring Clear Creek, whose snowmelt eventually becomes drinking water for my hometown of Thornton.
 ---

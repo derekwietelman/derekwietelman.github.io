@@ -24,5 +24,5 @@ sections:
 
         Last updated: {{< cv-updated >}}.
 
-        ![Cherry blossoms hanging over the calm water of the Tidal Basin](cv/tidal-basin.jpg "A spring morning under the cherry blossoms at the Tidal Basin, constructed in the late 1800s to help control flooding and flush the Washington Channel.")
+        ![Cherry blossoms hanging over the calm water of the Tidal Basin](cv/tidal-basin.jpg "A spring morning under the cherry blossoms at the Tidal Basin, built to harness the Potomac's tides and clear silt from the Washington Channel.")
 ---
