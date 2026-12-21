@@ -401,6 +401,7 @@ html:root {
   max-width: 53rem;
 }
 #bio .prose > p {
+  max-width: 48.75rem; /* 780px; at the full 800px one line stuck out well past the photo below it */
   text-wrap: pretty; /* no single word left on a paragraph's last line */
 }
 @media (min-width: 640px) {
