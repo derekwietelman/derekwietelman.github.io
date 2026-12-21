@@ -172,7 +172,7 @@
    caption (same white as the text). On phones and tablets each photo is no taller than 32rem, so a
    portrait photo doesn't fill a tablet screen. */
 #bio figure {
-  margin: 0 0 2rem;
+  margin: 2rem 0;
 }
 #bio figure img,
 #cv figure img,
@@ -325,7 +325,7 @@
 }
 
 /* Contact page on wide screens: the card on the left and the photo on the
-   right, in equal columns at the Bio and Research pages' 68rem width, with
+   right, in equal columns at the header's 68rem width, with
    the title across both. The photo is as tall as the card, its top and
    bottom edges level with the card's, with the caption below. */
 @media (min-width: 1024px) {
@@ -351,46 +351,35 @@
   }
 }
 
-/* Bio page on wide screens: text in a column on the left (about as wide as
-   the homepage bio), photos in a column on the right as a pair, centered
-   top to bottom against the whole text (phones show each photo below the
-   paragraph above it in the file). Written for two photos: both span the
-   full height of the right column (20 rows leaves room for more paragraphs;
-   unused rows have no height), and each is centered there, then shifted up
-   or down by half its own height, leaving a 4rem gap between them. */
-@media (min-width: 1024px) {
-  #bio .flex-col.max-w-prose,
-  #bio .prose {
-    width: 100%;
-    max-width: 68rem;
-  }
-  #bio .prose {
-    display: grid;
-    grid-template-columns: 58% 1fr;
-    column-gap: 6%;
-  }
-  #bio .prose > :not(figure) {
-    grid-column: 1;
-    margin: 1.2em 0 0;
-  }
-  /* Top margin matches the paragraphs' (1.2em), so the pair is centered on
-     the text itself, not on the space above the first line. */
+/* Bio page: one column as wide as the Research page's lists (53rem less side
+   padding), with a photo between paragraphs. From 640px up each photo is
+   cropped to a wide strip (3:1), as on the Research page; object-position
+   picks which part shows (0% = top of the photo, 100% = bottom). Phones show
+   the whole photo. If the width changes, change `image_sizes` in
+   content/bio.md to match. */
+#bio .flex-col.max-w-prose,
+#bio .prose {
+  width: 100%;
+  max-width: 53rem;
+}
+#bio .prose > p {
+  text-wrap: pretty; /* no single word left on a paragraph's last line */
+}
+@media (min-width: 640px) {
   #bio figure {
-    grid-column: 2;
-    grid-row: 1 / span 20;
-    align-self: center;
-    margin: 1.2em 0 0;
+    margin: 2.5rem 0;
   }
-  #bio figure:first-of-type {
-    transform: translateY(calc(-50% - 2rem));
-  }
-  #bio figure:last-of-type {
-    transform: translateY(calc(50% + 2rem));
-  }
-  /* Landscape photos fill the column; portrait ones are capped a little
-     shorter, so they don't tower over the text. */
   #bio figure img {
-    max-height: 26rem;
+    width: 100%;
+    max-height: none;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+  }
+  #bio figure:first-of-type img {
+    object-position: 50% 59%;
+  }
+  #bio figure:last-of-type img {
+    object-position: 50% 36%;
   }
 }
 
@@ -633,7 +622,7 @@ article:has(> main > .max-w-prose.grid) {
 }
 
 /* Header on wide screens (1024px+, where the full menu shows): the name and
-   menu sit within the same 68rem column as the Bio, Contact and paper pages,
+   menu sit within the same 68rem column as the Contact and paper pages,
    the name at its left edge (level with the text below) and the menu ending
    at its right edge. The theme pinned the name 12px from the window's edge
    and put the menu about 100px right of the page's center. Centering the
