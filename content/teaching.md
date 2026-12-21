@@ -29,5 +29,5 @@ sections:
 
         My [current CV](/cv/) lists my teaching experience.
 
-        ![The Potomac River between rocky banks lined with orange and gold fall foliage, with a bridge in the distance](teaching/potomac-river.jpg "An autumn morning along the Potomac River, downstream from where a Civil War–era aqueduct still takes in D.C.'s drinking water.")
+        ![The Potomac River between rocky banks lined with orange and gold fall foliage, with a bridge in the distance](teaching/potomac-river.jpg "An autumn morning along the Potomac River, downstream from where a Civil War–era aqueduct still takes in D.C.'s water supply.")
 ---

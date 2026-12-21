@@ -35,7 +35,7 @@ sections:
     id: research-photo-1
     content:
       text: |-
-        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder Creek, whose mountain headwaters supply much of Boulder's drinking water.")
+        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder Creek, whose mountain headwaters help fill Boulder's water bottles, bathtubs, and garden hoses.")
 
   - block: collection
     id: working-papers
@@ -53,7 +53,7 @@ sections:
     id: research-photo-2
     content:
       text: |-
-        ![The San Diego River at sunset, with a small tree-covered island between leafy banks under an orange sky](research/san-diego-river.jpg "A summer sunset over Mission Valley and the San Diego River, which is dammed upstream to help supply the city's drinking water.")
+        ![The San Diego River at sunset, with a small tree-covered island between leafy banks under an orange sky](research/san-diego-river.jpg "A summer sunset over Mission Valley and the San Diego River, which is dammed upstream to keep water in reserve for times of drought.")
 
   - block: works-in-progress
     id: works-in-progress
