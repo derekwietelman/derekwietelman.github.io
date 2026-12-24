@@ -35,7 +35,7 @@ sections:
     id: research-photo-1
     content:
       text: |-
-        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder Creek, whose mountain headwaters help fill Boulder's water bottles, bathtubs, and garden hoses.")
+        ![Boulder Creek tumbling over rocks between leafy green banks](research/boulder-creek.jpg "A summer morning on the banks of Boulder&nbsp;Creek, whose mountain headwaters help fill everything from bathtubs to beer glasses.")
 
   - block: collection
     id: working-papers
